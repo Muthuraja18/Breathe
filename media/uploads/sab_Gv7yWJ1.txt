@@ -1,0 +1,4 @@
+activity_type,quantity,unit
+Diesel Usage,100,Gallons
+Electricity,500,kWh
+Flight Travel,1200,km
